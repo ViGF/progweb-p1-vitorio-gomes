@@ -6,6 +6,13 @@ import { aviso } from './ui/aviso.js';
 import { contaService } from './services/contaService.js';
 import { contaView } from './ui/contaView.js';
 
+document.addEventListener('keydown', (evento) => {
+  if (evento.key === 'Tab' && !evento.shiftKey && document.activeElement === document.body) {
+    evento.preventDefault();
+    document.querySelector('#inv-nome').focus();
+  }
+});
+
 // ===================== INVESTIDORES =====================
 const investidores = criarStore({
   status: 'carregando', // 'carregando' | 'erro' | 'vazio' | 'sucesso'
