@@ -32,21 +32,22 @@
             <h2 id="titulo-investidores" class="h5 mb-0">Investidores</h2>
           </div>
           <form id="form-investidor" class="card-body" novalidate>
+            <p class="form-text mb-3">Campos com <span class="text-danger" aria-hidden="true">*</span> são obrigatórios.</p>
             <div class="mb-3">
-              <label for="inv-nome" class="form-label">Nome</label>
+              <label for="inv-nome" class="form-label">Nome <span class="text-danger" aria-hidden="true">*</span></label>
               <input id="inv-nome" name="nome" type="text" class="form-control" required>
             </div>
             <div class="mb-3">
-              <label for="inv-cpf" class="form-label">CPF</label>
+              <label for="inv-cpf" class="form-label">CPF <span class="text-danger" aria-hidden="true">*</span></label>
               <input id="inv-cpf" name="cpf" type="text" class="form-control"
                 inputmode="numeric" placeholder="000.000.000-00" required>
             </div>
             <div class="mb-3">
-              <label for="inv-email" class="form-label">E-mail</label>
+              <label for="inv-email" class="form-label">E-mail <span class="text-danger" aria-hidden="true">*</span></label>
               <input id="inv-email" name="email" type="email" class="form-control" required>
             </div>
             <div class="mb-3">
-              <label for="inv-celular" class="form-label">Celular</label>
+              <label for="inv-celular" class="form-label">Celular <span class="text-danger" aria-hidden="true">*</span></label>
               <input id="inv-celular" name="celular" type="text" class="form-control" required>
             </div>
             <div class="d-flex gap-2">
@@ -104,15 +105,16 @@
             <h2 id="titulo-contas" class="h5 mb-0">Contas de investimento</h2>
           </div>
           <form id="form-conta" class="card-body" novalidate>
+            <p class="form-text mb-3">Campos com <span class="text-danger" aria-hidden="true">*</span> são obrigatórios.</p>
             <div class="mb-3">
-              <label for="conta-investidor" class="form-label">Investidor</label>
+              <label for="conta-investidor" class="form-label">Investidor <span class="text-danger" aria-hidden="true">*</span></label>
               <!-- As opções vêm da lista de investidores, via JS -->
               <select id="conta-investidor" name="investidorId" class="form-select" required>
                 <option value="">Selecione…</option>
               </select>
             </div>
             <div class="mb-3">
-              <label for="conta-saldo" class="form-label">Saldo (R$)</label>
+              <label for="conta-saldo" class="form-label">Saldo (R$) <span class="text-danger" aria-hidden="true">*</span></label>
               <input id="conta-saldo" name="saldo" type="number" step="0.01" min="0" value="0" class="form-control" required>
             </div>
             <div class="d-flex gap-2">
